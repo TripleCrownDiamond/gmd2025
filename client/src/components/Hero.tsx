@@ -11,7 +11,7 @@ export function Hero() {
         <img
           src={heroImage}
           alt="Mamadi Doumbouya"
-          className="w-full h-full object-cover object-[calc(50%-10px)_top] md:object-[75%_center] opacity-100"
+          className="w-full h-full object-cover object-[calc(50%-30px)_top] md:object-[75%_center] opacity-100"
         />
         {/* Stronger gradient for contrast */}
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent md:bg-gradient-to-r md:from-slate-950 md:via-slate-950/80 md:to-transparent" />
