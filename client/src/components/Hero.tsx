@@ -5,7 +5,7 @@ import heroImage from "@assets/generated_images/presidential_candidate_hero_imag
 
 export function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden bg-slate-950">
+    <section className="relative min-h-[90vh] flex items-center pt-20 pb-20 overflow-hidden bg-slate-950">
       {/* Background Image with Deep Overlay */}
       <div className="absolute inset-0 z-0">
         <img
@@ -38,12 +38,12 @@ export function Hero() {
             Élections Présidentielles 2025
           </div>
 
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-heading font-black text-white leading-[0.9] mb-8 tracking-tight">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-heading font-black text-white leading-[0.9] mb-8 tracking-tight">
             Le <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-400">Renouveau</span>, <br />
             <span className="text-secondary drop-shadow-md">C'est Maintenant.</span>
           </h1>
           
-          <p className="text-xl md:text-2xl text-slate-300 mb-10 leading-relaxed max-w-xl font-light border-l-4 border-secondary pl-6">
+          <p className="text-lg md:text-xl text-slate-300 mb-10 leading-relaxed max-w-xl font-light border-l-4 border-secondary pl-6">
             Stabilité. Développement. Avenir. <br/>
             <span className="text-white font-medium">Mamadi Doumbouya</span>, le choix d'une Guinée unie.
           </p>
