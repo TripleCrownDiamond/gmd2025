@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
-import heroImage from "@assets/generated_images/presidential_candidate_hero_image.png";
+import heroImage from "@assets/generated_images/president_mamadi_doumbouya_portrait.png";
 
 export function Hero() {
   return (
@@ -11,10 +11,10 @@ export function Hero() {
         <img
           src={heroImage}
           alt="Mamadi Doumbouya"
-          className="w-full h-full object-cover opacity-60"
+          className="w-full h-full object-cover object-[75%_center] opacity-100"
         />
         {/* Stronger gradient for contrast */}
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/90 to-primary/30" />
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent" />
         
         {/* Modern Mesh Gradient Effect */}
