@@ -21,11 +21,11 @@ export function Features() {
   ];
 
   return (
-    <section id="candidat" className="py-24 bg-white">
+    <section id="candidat" className="py-24 bg-slate-950 border-t border-white/5">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">Pourquoi choisir GMD ?</h2>
-          <p className="text-lg text-muted-foreground">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Pourquoi choisir GMD ?</h2>
+          <p className="text-lg text-slate-400">
             De l'homme de transition au leader élu, découvrez la vision qui transforme la Guinée.
           </p>
         </div>
@@ -38,13 +38,13 @@ export function Features() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.2 }}
               viewport={{ once: true }}
-              className="p-8 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition-all duration-300 group"
+              className="p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-secondary/50 hover:bg-white/10 transition-all duration-300 group"
             >
-              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
-                <feature.icon className="w-7 h-7 text-primary group-hover:text-white transition-colors" />
+              <div className="w-14 h-14 rounded-xl bg-secondary/20 flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-slate-900 transition-colors">
+                <feature.icon className="w-7 h-7 text-secondary group-hover:text-slate-900 transition-colors" />
               </div>
-              <h3 className="text-xl font-bold text-foreground mb-3">{feature.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">
+              <h3 className="text-xl font-bold text-white mb-3">{feature.title}</h3>
+              <p className="text-slate-400 leading-relaxed">
                 {feature.description}
               </p>
             </motion.div>

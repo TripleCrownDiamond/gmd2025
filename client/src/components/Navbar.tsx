@@ -27,12 +27,12 @@ export function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-white/90 backdrop-blur-md shadow-sm py-4" : "bg-transparent py-6"
+        isScrolled ? "bg-slate-950/90 backdrop-blur-md shadow-sm py-4 border-b border-white/10" : "bg-transparent py-6"
       }`}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
-        <Link href="/" className="text-2xl font-heading font-bold tracking-tighter text-primary flex items-center gap-2">
-          <span className="bg-secondary text-primary-foreground w-8 h-8 flex items-center justify-center rounded-full font-bold">G</span>
+        <Link href="/" className="text-2xl font-heading font-bold tracking-tighter text-white flex items-center gap-2">
+          <span className="bg-secondary text-slate-950 w-8 h-8 flex items-center justify-center rounded-full font-bold">G</span>
           <span>GMD 2025</span>
         </Link>
 
@@ -43,14 +43,14 @@ export function Navbar() {
               key={link.name}
               href={link.href}
               className={`text-sm font-medium transition-colors hover:text-secondary ${
-                isScrolled ? "text-foreground" : "text-white drop-shadow-md"
+                isScrolled ? "text-slate-300" : "text-white drop-shadow-md"
               }`}
             >
               {link.name}
             </a>
           ))}
           <Button 
-            className="bg-secondary hover:bg-secondary/90 text-primary-foreground font-bold rounded-full px-6"
+            className="bg-secondary hover:bg-secondary/90 text-slate-900 font-bold rounded-full px-6"
           >
             Rejoindre le Mouvement
           </Button>
@@ -58,10 +58,10 @@ export function Navbar() {
 
         {/* Mobile Toggle */}
         <button 
-          className="md:hidden text-primary"
+          className="md:hidden text-white"
           onClick={() => setIsOpen(!isOpen)}
         >
-          {isOpen ? <X /> : <Menu className={isScrolled ? "text-foreground" : "text-white"} />}
+          {isOpen ? <X /> : <Menu className="text-white" />}
         </button>
       </div>
 
@@ -72,19 +72,19 @@ export function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 right-0 bg-white shadow-lg border-t border-gray-100 p-6 md:hidden flex flex-col gap-4"
+            className="absolute top-full left-0 right-0 bg-slate-900 shadow-lg border-t border-white/10 p-6 md:hidden flex flex-col gap-4"
           >
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-lg font-medium text-foreground hover:text-primary"
+                className="text-lg font-medium text-white hover:text-secondary"
                 onClick={() => setIsOpen(false)}
               >
                 {link.name}
               </a>
             ))}
-            <Button className="w-full bg-primary text-white">
+            <Button className="w-full bg-secondary text-slate-900 font-bold">
               Rejoindre le Mouvement
             </Button>
           </motion.div>

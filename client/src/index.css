@@ -5,33 +5,33 @@
 
 @theme inline {
   /* Colors based on Deep Blue/Teal and Gold/Yellow */
-  --color-background: hsl(210 20% 98%);
-  --color-foreground: hsl(215 25% 27%); /* Dark Blue-Grey for text */
+  --color-background: hsl(222 47% 11%); /* Slate 950 */
+  --color-foreground: hsl(210 40% 98%); /* Slate 50 */
   
-  --color-card: hsl(0 0% 100%);
-  --color-card-foreground: hsl(215 25% 27%);
+  --color-card: hsl(217 33% 17%); /* Slate 900 */
+  --color-card-foreground: hsl(210 40% 98%);
   
-  --color-popover: hsl(0 0% 100%);
-  --color-popover-foreground: hsl(215 25% 27%);
+  --color-popover: hsl(222 47% 11%);
+  --color-popover-foreground: hsl(210 40% 98%);
   
-  --color-primary: hsl(210 100% 25%); /* Deeper Presidential Blue */
+  --color-primary: hsl(210 100% 50%); /* Lighter Blue for dark mode contrast */
   --color-primary-foreground: hsl(0 0% 100%);
   
   --color-secondary: hsl(45 96% 53%); /* Bright Gold/Yellow */
-  --color-secondary-foreground: hsl(215 25% 20%);
+  --color-secondary-foreground: hsl(222 47% 11%);
   
-  --color-muted: hsl(210 20% 90%);
-  --color-muted-foreground: hsl(215 20% 50%);
+  --color-muted: hsl(217 33% 17%);
+  --color-muted-foreground: hsl(215 20% 65%);
   
-  --color-accent: hsl(200 50% 95%);
-  --color-accent-foreground: hsl(200 100% 35%);
+  --color-accent: hsl(217 33% 17%);
+  --color-accent-foreground: hsl(210 40% 98%);
   
-  --color-destructive: hsl(0 84% 60%);
+  --color-destructive: hsl(0 62% 30%);
   --color-destructive-foreground: hsl(0 0% 100%);
   
-  --color-border: hsl(214 32% 91%);
-  --color-input: hsl(214 32% 91%);
-  --color-ring: hsl(200 100% 35%);
+  --color-border: hsl(217 33% 17%);
+  --color-input: hsl(217 33% 17%);
+  --color-ring: hsl(210 100% 50%);
   
   --radius-sm: 0.3rem;
   --radius-md: 0.5rem;
