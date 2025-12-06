@@ -70,3 +70,16 @@ export function Hero() {
            {/* Maybe a statistic or quote card here? keeping it clean for now */}
         </motion.div>
       </div>
+
+      {/* Scroll Indicator */}
+      <motion.div 
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/50 flex flex-col items-center gap-2"
+        animate={{ y: [0, 10, 0] }}
+        transition={{ repeat: Infinity, duration: 2 }}
+      >
+        <span className="text-xs uppercase tracking-widest">Découvrir</span>
+        <div className="w-px h-12 bg-linear-to-b from-white/0 via-white/50 to-white/0" />
+      </motion.div>
+    </section>
+  );
+}
