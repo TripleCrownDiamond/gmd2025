@@ -5,17 +5,17 @@ import heroImage from "@assets/generated_images/president_mamadi_doumbouya_portr
 
 export function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center pt-20 pb-20 overflow-hidden bg-slate-950">
+    <section className="relative min-h-[105vh] md:min-h-[90vh] flex items-end md:items-center pb-24 md:pb-20 pt-20 overflow-hidden bg-slate-950">
       {/* Background Image with Deep Overlay */}
       <div className="absolute inset-0 z-0">
         <img
           src={heroImage}
           alt="Mamadi Doumbouya"
-          className="w-full h-full object-cover object-[75%_center] opacity-100"
+          className="w-full h-full object-cover object-[center_top] md:object-[75%_center] opacity-100"
         />
         {/* Stronger gradient for contrast */}
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent md:bg-gradient-to-r md:from-slate-950 md:via-slate-950/80 md:to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />
         
         {/* Modern Mesh Gradient Effect */}
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/20 blur-[120px] rounded-full mix-blend-overlay" />
@@ -27,7 +27,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="max-w-3xl pt-48 md:pt-0"
+          className="max-w-3xl"
         >
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/5 backdrop-blur-md border border-white/10 rounded-full text-secondary font-bold text-sm mb-8 shadow-lg">
