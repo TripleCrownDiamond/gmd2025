@@ -14,11 +14,11 @@
   --color-popover: hsl(0 0% 100%);
   --color-popover-foreground: hsl(215 25% 27%);
   
-  --color-primary: hsl(200 100% 35%); /* Deep Cyan/Teal - Trust & Stability */
+  --color-primary: hsl(210 100% 25%); /* Deeper Presidential Blue */
   --color-primary-foreground: hsl(0 0% 100%);
   
-  --color-secondary: hsl(45 100% 50%); /* Gold/Yellow - Energy & Youth */
-  --color-secondary-foreground: hsl(215 25% 27%);
+  --color-secondary: hsl(45 96% 53%); /* Bright Gold/Yellow */
+  --color-secondary-foreground: hsl(215 25% 20%);
   
   --color-muted: hsl(210 20% 90%);
   --color-muted-foreground: hsl(215 20% 50%);
